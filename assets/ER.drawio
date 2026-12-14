@@ -1,0 +1,169 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="6RR9PROdDUU-TX5DVM5H">
+    <mxGraphModel dx="964" dy="633" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TRACK" parent="1" style="swimlane;fontStyle=1;startSize=26;horizontal=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="TRACK" vertex="1">
+          <mxGeometry height="70" width="210" x="520" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="TRACK_1" parent="TRACK" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="PK  track_id : int" vertex="1">
+          <mxGeometry height="22" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="TRACK_2" parent="TRACK" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="name : string" vertex="1">
+          <mxGeometry height="22" width="210" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="SELECTION" parent="1" style="swimlane;fontStyle=1;startSize=26;horizontal=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="SELECTION" vertex="1">
+          <mxGeometry height="136" width="210" x="20" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="SELECTION_1" parent="SELECTION" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="PK  selection_id : int" vertex="1">
+          <mxGeometry height="22" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SELECTION_2" parent="SELECTION" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="FK  student_key : string" vertex="1">
+          <mxGeometry height="22" width="210" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="SELECTION_3" parent="SELECTION" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="FK  track_id : int" vertex="1">
+          <mxGeometry height="22" width="210" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="SELECTION_4" parent="SELECTION" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="exam_scores : string" vertex="1">
+          <mxGeometry height="22" width="210" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="SELECTION_5" parent="SELECTION" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="time_spent : int" vertex="1">
+          <mxGeometry height="22" width="210" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMISSION" parent="1" style="swimlane;fontStyle=1;startSize=26;horizontal=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ADMISSION" vertex="1">
+          <mxGeometry height="92" width="210" x="270" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMISSION_1" parent="ADMISSION" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="PK, FK  student_key : string" vertex="1">
+          <mxGeometry height="22" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMISSION_2" parent="ADMISSION" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="FK  track_id : int" vertex="1">
+          <mxGeometry height="22" width="210" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMISSION_3" parent="ADMISSION" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="source : string" vertex="1">
+          <mxGeometry height="22" width="210" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="GRADE" parent="1" style="swimlane;fontStyle=1;startSize=26;horizontal=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="GRADE" vertex="1">
+          <mxGeometry height="158" width="210" x="520" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="GRADE_1" parent="GRADE" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="PK, FK  student_key : string" vertex="1">
+          <mxGeometry height="22" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="GRADE_2" parent="GRADE" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="FK  track_id : int" vertex="1">
+          <mxGeometry height="22" width="210" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="GRADE_3" parent="GRADE" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="homework_score : float" vertex="1">
+          <mxGeometry height="22" width="210" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="GRADE_4" parent="GRADE" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="project_score : float" vertex="1">
+          <mxGeometry height="22" width="210" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="GRADE_5" parent="GRADE" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="final_score : float" vertex="1">
+          <mxGeometry height="22" width="210" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="GRADE_6" parent="GRADE" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="completion_status : string" vertex="1">
+          <mxGeometry height="22" width="210" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="FEEDBACK" parent="1" style="swimlane;fontStyle=1;startSize=26;horizontal=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="FEEDBACK" vertex="1">
+          <mxGeometry height="158" width="210" x="770" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="FEEDBACK_1" parent="FEEDBACK" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="PK, FK  student_key : string" vertex="1">
+          <mxGeometry height="22" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="FEEDBACK_2" parent="FEEDBACK" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="FK  track_id : int" vertex="1">
+          <mxGeometry height="22" width="210" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="FEEDBACK_3" parent="FEEDBACK" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="module_ratings : string" vertex="1">
+          <mxGeometry height="22" width="210" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="FEEDBACK_4" parent="FEEDBACK" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="csat : int" vertex="1">
+          <mxGeometry height="22" width="210" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="FEEDBACK_5" parent="FEEDBACK" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="nps : int" vertex="1">
+          <mxGeometry height="22" width="210" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="FEEDBACK_6" parent="FEEDBACK" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="review_text : string" vertex="1">
+          <mxGeometry height="22" width="210" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="EMPLOYMENT" parent="1" style="swimlane;fontStyle=1;startSize=26;horizontal=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="EMPLOYMENT" vertex="1">
+          <mxGeometry height="114" width="210" x="1020" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="EMPLOYMENT_1" parent="EMPLOYMENT" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="PK, FK  student_key : string" vertex="1">
+          <mxGeometry height="22" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="EMPLOYMENT_2" parent="EMPLOYMENT" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="FK  track_id : int" vertex="1">
+          <mxGeometry height="22" width="210" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="EMPLOYMENT_3" parent="EMPLOYMENT" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="mentor_review : string" vertex="1">
+          <mxGeometry height="22" width="210" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="EMPLOYMENT_4" parent="EMPLOYMENT" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="status : string" vertex="1">
+          <mxGeometry height="22" width="210" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="STUDENT" parent="1" style="swimlane;fontStyle=1;startSize=26;horizontal=1;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="STUDENT" vertex="1">
+          <mxGeometry height="114" width="210" x="520" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="STUDENT_1" parent="STUDENT" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="PK  student_key : string" vertex="1">
+          <mxGeometry height="22" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="STUDENT_2" parent="STUDENT" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="full_name : string" vertex="1">
+          <mxGeometry height="22" width="210" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="STUDENT_3" parent="STUDENT" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="university : string" vertex="1">
+          <mxGeometry height="22" width="210" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="STUDENT_4" parent="STUDENT" style="text;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="city : string" vertex="1">
+          <mxGeometry height="22" width="210" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="AUDIT_LOG" parent="1" style="swimlane;fontStyle=1;startSize=26;horizontal=1;collapsible=0;fillColor=#f5f5f5;strokeColor=#666666;" value="AUDIT_LOG" vertex="1">
+          <mxGeometry height="136" width="210" x="1020" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="AUDIT_LOG_1" parent="AUDIT_LOG" style="text;strokeColor=#666666;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="PK  event_id : int" vertex="1">
+          <mxGeometry height="22" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="AUDIT_LOG_2" parent="AUDIT_LOG" style="text;strokeColor=#666666;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="event_time : datetime" vertex="1">
+          <mxGeometry height="22" width="210" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="AUDIT_LOG_3" parent="AUDIT_LOG" style="text;strokeColor=#666666;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="event_type : string" vertex="1">
+          <mxGeometry height="22" width="210" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="AUDIT_LOG_4" parent="AUDIT_LOG" style="text;strokeColor=#666666;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="user_name : string" vertex="1">
+          <mxGeometry height="22" width="210" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="AUDIT_LOG_5" parent="AUDIT_LOG" style="text;strokeColor=#666666;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;" value="details : string" vertex="1">
+          <mxGeometry height="22" width="210" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="TRACK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="SELECTION">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" edge="1" parent="1" source="TRACK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="ADMISSION">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" edge="1" parent="1" source="TRACK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="GRADE">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" edge="1" parent="1" source="TRACK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="FEEDBACK">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" edge="1" parent="1" source="TRACK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="EMPLOYMENT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r6" edge="1" parent="1" source="STUDENT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="SELECTION">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r7" edge="1" parent="1" source="STUDENT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToOne;endFill=0;" target="ADMISSION">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r8" edge="1" parent="1" source="STUDENT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToOne;endFill=0;" target="GRADE">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r9" edge="1" parent="1" source="STUDENT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToOne;endFill=0;" target="FEEDBACK">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r10" edge="1" parent="1" source="STUDENT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToOne;endFill=0;" target="EMPLOYMENT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
